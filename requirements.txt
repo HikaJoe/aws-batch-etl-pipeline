@@ -1,0 +1,16 @@
+boto3==1.42.97
+botocore==1.42.97
+greenlet==3.2.5
+jmespath==1.1.0
+numpy==2.0.2
+pandas==2.3.3
+psycopg2-binary==2.9.12
+python-dateutil==2.9.0.post0
+python-dotenv==1.2.1
+pytz==2026.6
+s3transfer==0.16.1
+six==1.17.0
+SQLAlchemy==2.0.58
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==1.26.20
