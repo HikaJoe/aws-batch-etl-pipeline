@@ -236,3 +236,6 @@ logs/
 # Local data files
 data/raw/*
 data/processed/*
+
+# Local project evidence (screenshots and test outputs)
+docs/evidence/
