@@ -36,7 +36,41 @@ A cloud-based batch ETL pipeline built with Python and AWS services (S3, EC2, RD
     # python3 -m pytest tests/test_extract.py -v
     # 
 
+# Run the data transformation module:
+    # python3 -m src.transform
+    # 
+
+# Inspect why sales records were rejected:
+    # python3 -c "import pandas as pd; df = pd.read_csv('data/processed/rejected/sales_rejected.csv'); print(df['rejection_reason'].value_counts().to_string())"
+    # 
+    # 
+
+# Verify that the cleaned datasets contain no duplicate primary keys:
+    # python3 -c "import pandas as pd; files = {'customers': 'data/processed/customers_clean.csv', 'products': 'data/processed/products_clean.csv', 'sales': 'data/processed/sales_clean.csv'}; keys = {'customers': 'customer_id', 'products': 'product_id', 'sales': 'sale_id'}; [print(name, 'duplicate IDs:', df[keys[name]].duplicated().sum()) for name, path in files.items() for df in [pd.read_csv(path)]]"
+    # 
+
+# Transformation tests:
+    # python3 -m pytest tests/test_transform.py -v
+
+# Validate cleaned data:
+    # python3 -m src.validate
+
+# Validation tests:
+    # python3 -m pytest tests/test_validate.py -v
+
 #
-# 
-# 
-# 
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
